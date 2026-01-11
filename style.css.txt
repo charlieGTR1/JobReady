@@ -1,0 +1,72 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #0a3d91; /* blue text */
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #0a3d91; /* blue background */
+    color: #fff;
+}
+
+header .logo {
+    width: 150px;
+    margin-bottom: 20px;
+}
+
+header .btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background-color: #ffffff;
+    color: #0a3d91;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+#tool textarea {
+    width: 80%;
+    height: 100px;
+    margin: 10px 0;
+    padding: 10px;
+    font-size: 16px;
+}
+
+#tool button {
+    padding: 10px 20px;
+    font-size: 18px;
+    background-color: #0a3d91;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#output {
+    margin-top: 20px;
+    white-space: pre-wrap;
+    text-align: left;
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+    border: 1px solid #0a3d91;
+    padding: 15px;
+    border-radius: 5px;
+    min-height: 100px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #f1f1f1;
+}

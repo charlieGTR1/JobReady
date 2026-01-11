@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobReady</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- HERO SECTION -->
+    <header>
+        <img src="assets/logo.png" alt="JobReady Logo" class="logo">
+        <h1>Create a job-ready CV and cover letter in minutes</h1>
+        <p>Built for UK job applications. Simple, fast, and professional.</p>
+        <a href="https://buy.stripe.com/28EbJ3csB7cC4A9bkh5EY09" class="btn">Improve My CV - £10</a>
+    </header>
+
+    <!-- TOOL SECTION -->
+    <section id="tool">
+        <h2>Generate Your CV & Cover Letter</h2>
+        <textarea id="cv" placeholder="Paste your CV here"></textarea>
+        <textarea id="job" placeholder="Paste the job description here"></textarea>
+        <button id="generate">Generate</button>
+        <div id="output"></div>
+    </section>
+
+    <!-- PRICING SECTION -->
+    <section id="pricing">
+        <h2>Pricing</h2>
+        <p>£10 per month - cancel anytime</p>
+        <a href="https://buy.stripe.com/28EbJ3csB7cC4A9bkh5EY09" class="btn">Subscribe Now</a>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>Privacy Policy | Terms & Conditions</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

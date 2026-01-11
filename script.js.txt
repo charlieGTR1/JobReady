@@ -1,0 +1,10 @@
+document.getElementById("generate").addEventListener("click", function() {
+    const cv = document.getElementById("cv").value;
+    const job = document.getElementById("job").value;
+
+    // Placeholder AI response
+    const improvedCV = `Improved CV based on: ${cv.substring(0, 50)}...`;
+    const coverLetter = `Tailored cover letter based on: ${job.substring(0, 50)}...`;
+
+    document.getElementById("output").innerText = `=== Improved CV ===\n${improvedCV}\n\n=== Cover Letter ===\n${coverLetter}`;
+});
